@@ -76,8 +76,9 @@ totals to within 1.7% (the difference comes from the population base).
 
 ## Cite
 
-Sitthirat P, et al. Who the market reached: contracted private primary care and
-spatial access in Thailand, 2024–2026. Working paper in preparation; 2026.
+Sitthirat P. Who the Market Reached: Thailand Primary Care Access. Version 1.1
+(preliminary). Zenodo; 2026. https://doi.org/10.5281/zenodo.24533162.
+Interactive map: https://ramathibodi-hpsr.github.io/thailand-primary-care/
 
 ## License
 
